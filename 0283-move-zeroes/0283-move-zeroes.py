@@ -12,5 +12,3 @@ class Solution(object):
         while insert<len(nums):
             nums[insert]=0
             insert+=1
-                
-            
